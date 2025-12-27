@@ -1,0 +1,26 @@
+# Subtitles for [Toonworld4all] Dragon Ball Super Ep.79 BD 1080p x265 10bit Multi Audio ESubs
+
+Language: eng
+Title: Songs & Signs (Dub)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/a65ffbb5542f80ec_eng_0.ass
+Filename: a65ffbb5542f80ec_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Closed Captions (Dub)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/5a69cf566648bf45_eng_1.ass
+Filename: 5a69cf566648bf45_eng_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Crunchyroll (RH)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/f840a4066c0d8333_eng_2.ass
+Filename: f840a4066c0d8333_eng_2.ass
+
+--------------------------------------------------------------------------------
+
